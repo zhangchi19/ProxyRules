@@ -3,3 +3,4 @@
 .longbridge.global
 .longportapp.com
 .longbridge.com
+.longbridgeapp.com
